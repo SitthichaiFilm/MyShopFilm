@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Shop</title>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Prompt', sans-serif;
+            background: linear-gradient(to right, #fefcea, #f1daff);
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+
+        h2 {
+            text-align: center;
+            color: #6a5acd;
+            font-size: 32px;
+            margin-bottom: 30px;
+        }
+
+        h4 {
+            color: #4a4a4a;
+            margin-top: 40px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            margin-bottom: 30px;
+            background-color: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        table th, table td {
+            padding: 14px 18px;
+            border: 1px solid #e0e0e0;
+            text-align: center;
+            font-size: 16px;
+        }
+
+        table th {
+            background-color: #b19cd9;
+            color: white;
+        }
+
+        table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        button {
+            background: #ffb6b9;
+            color: #fff;
+            padding: 12px 25px;
+            font-size: 16px;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            background: #f67280;
+        }
+
+        @media (max-width: 768px) {
+            table, th, td {
+                font-size: 13px;
+            }
+
+            button {
+                width: 100%;
+                margin-top: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h2>My SHOP</h2>
+
+    <h4>ข้อมูลลูกค้า:</h4>
+    <button type="button" onclick="loadXMLDoc()">ข้อมูลลูกค้า</button>
+    <table>
+        <tr>
+            <th>firstName</th>
+            <th>lastName</th>
+            <th>nickname</th>
+            <th>age</th>
+            <th>id</th>
+        </tr>
+        <tr>
+            <td id="demo1"></td>
+            <td id="demo2"></td>
+            <td id="demo3"></td>
+            <td id="demo4"></td>
+            <td id="demo5"></td>
+        </tr>
+    </table>
+
+    <h4>ข้อมูลสินค้า:</h4>
+    <button type="button" onclick="loadXMLDoc1()">ข้อมูลสินค้า</button>
+    <table>
+        <tr>
+            <th>id</th>
+            <th>product</th>
+            <th>description</th>
+            <th>price</th>
+            <th>quantity</th>
+        </tr>
+        <tr>
+            <td id="po1"></td>
+            <td id="po2"></td>
+            <td id="po3"></td>
+            <td id="po4"></td>
+            <td id="po5"></td>
+        </tr>
+    </table>
+
+    <h4>ออเดอร์สินค้า:</h4>
+    <button type="button" onclick="loadXMLDoc2()">ออเดอร์</button>
+    <table>
+        <tr>
+            <th>name</th>
+            <th>product</th>
+            <th>quantity</th>
+            <th>price</th>
+            <th>total</th>
+        </tr>
+        <tr>
+            <td id="em1"></td>
+            <td id="em2"></td>
+            <td id="em3"></td>
+            <td id="em4"></td>
+            <td id="em5"></td>
+        </tr>
+    </table>
+
+    <h4>ข้อมูลการขนส่ง:</h4>
+    <button type="button" onclick="loadXMLDoc3()">ข้อมูลการขนส่ง</button>
+    <table>
+        <tr>
+            <th>transportID</th>
+            <th>company</th>
+            <th>type</th>
+            <th>date</th>
+            <th>status</th>
+        </tr>
+        <tr>
+            <td id="buy1"></td>
+            <td id="buy2"></td>
+            <td id="buy3"></td>
+            <td id="buy4"></td>
+            <td id="buy5"></td>
+        </tr>
+    </table>
+
+    <script src="shop.js"></script>
+</body>
+</html>

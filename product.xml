@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<products>
+    <product>
+        <id>101</id>
+        <name>จอคอมพิวเตอร์</name>
+        <description>จอขนาด 24 นิ้ว Full HD พาเนล IPS</description>
+        <price>3290</price>
+        <quantity>12</quantity>
+    </product>
+    <product>
+        <id>102</id>
+        <name>โน้ตบุ๊ก</name>
+        <description>โน้ตบุ๊กขนาด 15.6 นิ้ว CPU Intel i5</description>
+        <price>18900</price>
+        <quantity>8</quantity>
+    </product>
+    <product>
+        <id>103</id>
+        <name>เมมโมรี่การ์ด</name>
+        <description>MicroSD Card 128GB ความเร็วสูง</description>
+        <price>650</price>
+        <quantity>30</quantity>
+    </product>
+    <product>
+        <id>104</id>
+        <name>ลำโพงบลูทูธ</name>
+        <description>เสียงดัง เบสแน่น แบตเตอรี่ใช้งานได้ยาวนาน</description>
+        <price>1190</price>
+        <quantity>25</quantity>
+    </product>
+    <product>
+        <id>105</id>
+        <name>กล้องเว็บแคม</name>
+        <description>ความละเอียด 1080p พร้อมไมค์ในตัว</description>
+        <price>790</price>
+        <quantity>18</quantity>
+    </product>
+</products>

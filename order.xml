@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<customers>
+    <customer>
+        <name>ปัณณทัต</name>
+        <product>จอคอมพิวเตอร์</product>
+        <quantity>2</quantity>
+        <price>3290</price>
+        <total>6580</total>
+        <productDetails>
+            <id>101</id>
+            <description>จอขนาด 24 นิ้ว Full HD พาเนล IPS</description>
+            <stock>12</stock>
+        </productDetails>
+    </customer>
+    <customer>
+        <name>รัฐภาค</name>
+        <product>โน้ตบุ๊ก</product>
+        <quantity>1</quantity>
+        <price>18900</price>
+        <total>18900</total>
+        <productDetails>
+            <id>102</id>
+            <description>โน้ตบุ๊กขนาด 15.6 นิ้ว CPU Intel i5</description>
+            <stock>8</stock>
+        </productDetails>
+    </customer>
+    <customer>
+        <name>สิทธิ์ชัย</name>
+        <product>เมมโมรี่การ์ด</product>
+        <quantity>3</quantity>
+        <price>650</price>
+        <total>1950</total>
+        <productDetails>
+            <id>103</id>
+            <description>MicroSD Card 128GB ความเร็วสูง</description>
+            <stock>30</stock>
+        </productDetails>
+    </customer>
+    <customer>
+        <name>วริศ</name>
+        <product>ลำโพงบลูทูธ</product>
+        <quantity>2</quantity>
+        <price>1190</price>
+        <total>2380</total>
+        <productDetails>
+            <id>104</id>
+            <description>เสียงดัง เบสแน่น แบตเตอรี่ใช้งานได้ยาวนาน</description>
+            <stock>25</stock>
+        </productDetails>
+    </customer>
+    <customer>
+        <name>ศักดิ์ผล</name>
+        <product>กล้องเว็บแคม</product>
+        <quantity>5</quantity>
+        <price>790</price>
+        <total>3950</total>
+        <productDetails>
+            <id>105</id>
+            <description>ความละเอียด 1080p พร้อมไมค์ในตัว</description>
+            <stock>18</stock>
+        </productDetails>
+    </customer>
+</customers>
